@@ -184,6 +184,19 @@ const components = [
     ],
   },
   {
+    title: "بطاقات من السفر (ريلز)",
+    icon: "sicon-image",
+    name: "ticket-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["وصلت معهم", "Arrived with them"], title: ["بطاقات بريدية من رحلاتهم", "Postcards from their trips"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/7429314/7429314-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/7429314/pexels-photo-7429314.jpeg?auto=compress&cs=tinysrgb&w=600", ["تجهيز الشنطة", "Packing up"], ["الرياض · وسط ٦٥", "Riyadh · Medium 65"], ["شاهد الأحجام", "See the sizes"], "#sizes"],
+        ["https://videos.pexels.com/video-files/7429376/7429376-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/7429376/pexels-photo-7429376.jpeg?auto=compress&cs=tinysrgb&w=600", ["قبل الخروج", "Heading out"], ["جدة · صغيرة ٥٥", "Jeddah · Small 55"], ["فحص المقصورة", "Cabin check"], "#cabin"],
+        ["https://videos.pexels.com/video-files/8044819/8044819-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/8044819/pexels-photo-8044819.jpeg?auto=compress&cs=tinysrgb&w=600", ["في الممر", "In the corridor"], ["إسطنبول · الطقم", "Istanbul · The set"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/7009541/7009541-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/7009541/pexels-photo-7009541.jpeg?auto=compress&cs=tinysrgb&w=600", ["على الطريق", "On the road"], ["القاهرة · كبيرة ٧٥", "Cairo · Large 75"], ["", ""], ""],
+      ] }),
+  },
+  {
     title: "أسئلة الرحلة",
     icon: "sicon-help",
     name: "travel-faq",
@@ -251,6 +264,13 @@ const components = [
     }),
   },
   {
+    title: "ملصق خصم الحقيبة (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "ticket-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["ملصق الأولوية", "Priority tag"], title: ["خصم على طقم الحقائب", "Off the luggage set"], text: ["علّق الملصق واستخدم الكود عند الدفع.", "Tag it and use the code at checkout."], percent: ["١٥٪", "15%"], code: "RIHLA15", note: ["على الطقم الكامل فقط.", "On the full set only."], button: ["احجز الطقم", "Book the set"], image: IMG.set }),
+  },
+  {
     title: "فوتر الرحلة",
     icon: "sicon-store",
     name: "ticket-footer",
@@ -267,26 +287,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن حقيبة", "Hello, I have a question about a case"],
       waBg: "#2a9d8f", waInk: "#ffffff", topBg: "#ef6c33", topInk: "#ffffff",
     }),
-  },
-  {
-    title: "بطاقات من السفر (ريلز)",
-    icon: "sicon-image",
-    name: "ticket-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["وصلت معهم", "Arrived with them"], title: ["بطاقات بريدية من رحلاتهم", "Postcards from their trips"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/7429314/7429314-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/7429314/pexels-photo-7429314.jpeg?auto=compress&cs=tinysrgb&w=600", ["تجهيز الشنطة", "Packing up"], ["الرياض · وسط ٦٥", "Riyadh · Medium 65"], ["شاهد الأحجام", "See the sizes"], "#sizes"],
-        ["https://videos.pexels.com/video-files/7429376/7429376-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/7429376/pexels-photo-7429376.jpeg?auto=compress&cs=tinysrgb&w=600", ["قبل الخروج", "Heading out"], ["جدة · صغيرة ٥٥", "Jeddah · Small 55"], ["فحص المقصورة", "Cabin check"], "#cabin"],
-        ["https://videos.pexels.com/video-files/8044819/8044819-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/8044819/pexels-photo-8044819.jpeg?auto=compress&cs=tinysrgb&w=600", ["في الممر", "In the corridor"], ["إسطنبول · الطقم", "Istanbul · The set"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/7009541/7009541-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/7009541/pexels-photo-7009541.jpeg?auto=compress&cs=tinysrgb&w=600", ["على الطريق", "On the road"], ["القاهرة · كبيرة ٧٥", "Cairo · Large 75"], ["", ""], ""],
-      ] }),
-  },
-  {
-    title: "ملصق خصم الحقيبة (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "ticket-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["ملصق الأولوية", "Priority tag"], title: ["خصم على طقم الحقائب", "Off the luggage set"], text: ["علّق الملصق واستخدم الكود عند الدفع.", "Tag it and use the code at checkout."], percent: ["١٥٪", "15%"], code: "RIHLA15", note: ["على الطقم الكامل فقط.", "On the full set only."], button: ["احجز الطقم", "Book the set"], image: IMG.set }),
   },
 ];
 
