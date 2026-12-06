@@ -298,7 +298,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-luggage-landing",
-  name: { ar: "مجموعة حقائب السفر", en: "Luggage" },
+  name: { ar: "مجموعة حقائب السفر", en: "Saji Luggage" },
   description: {
     ar: "صفحتا هبوط لمتاجر حقائب السفر. رحلة تعرض الحقيبة كبطاقة صعود وفحص المقصورة والأحجام والتجهيز والاختبارات والمزايا، وحقيبة تختصر الطريق إلى الأحجام والمزايا والآراء.",
     en: "Two landing pages for luggage stores. Rihla shows the case as a boarding pass, a cabin check, sizes, a packing planner, lab tests and features. Haqiba goes straight to sizes, features and reviews.",
