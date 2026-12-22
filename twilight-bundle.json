@@ -13,7 +13,7 @@
         "url": "https://saji-tech.com/"
     },
     "author_email": "sajispprt@gmail.com",
-    "support_url": "https://saji-tech.com/",
+    "support_url": "https://github.com/Ashaheen892/tw-luggage-landing",
     "repository": "https://github.com/Ashaheen892/tw-luggage-landing",
     "features": [
         "landing-page-templates"
@@ -3690,18 +3690,18 @@
             "path": "templates.rihla",
             "category_id": 915304371,
             "primary_color": "#ef6c33",
-            "thumbnail": null,
-            "public_preview_url": "https://salla.design/preview/s/hw9k7xciw8fn/rihla",
-            "is_default": true
+            "thumbnail": "templates-thumbs/f006c4b5-41a2-47d6-9408-5ee2b6b939e3.jpg",
+            "is_default": true,
+            "public_preview_url": "https://salla.design/preview/s/hw9k7xciw8fn/rihla"
         },
         {
             "id": "a283164c-985f-4bf6-a67d-4cffbafe77fa",
             "path": "templates.haqiba",
             "category_id": 915304371,
             "primary_color": "#1b2a4a",
-            "thumbnail": null,
-            "public_preview_url": "https://salla.design/preview/s/hw9k7xciw8fn/haqiba",
-            "is_default": false
+            "thumbnail": "templates-thumbs/a283164c-985f-4bf6-a67d-4cffbafe77fa.jpg",
+            "is_default": false,
+            "public_preview_url": "https://salla.design/preview/s/hw9k7xciw8fn/haqiba"
         }
     ]
 }
