@@ -3688,20 +3688,20 @@
         {
             "id": "f006c4b5-41a2-47d6-9408-5ee2b6b939e3",
             "path": "templates.rihla",
-            "category_id": "",
+            "category_id": 915304371,
             "primary_color": "#ef6c33",
-            "thumbnail": "",
-            "is_default": true,
-            "public_preview_url": "https://salla.design/preview/s/hw9k7xciw8fn/rihla"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/hw9k7xciw8fn/rihla",
+            "is_default": true
         },
         {
             "id": "a283164c-985f-4bf6-a67d-4cffbafe77fa",
             "path": "templates.haqiba",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#1b2a4a",
-            "thumbnail": "",
-            "is_default": false,
-            "public_preview_url": "https://salla.design/preview/s/hw9k7xciw8fn/haqiba"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/hw9k7xciw8fn/haqiba",
+            "is_default": false
         }
     ]
 }
