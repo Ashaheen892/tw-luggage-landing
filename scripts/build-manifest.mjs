@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(7368309, 1000),
@@ -21,23 +21,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس الرحلة",
-    icon: "sicon-store",
-    name: "ticket-bar",
-    props: { "min-height": "94px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 152×96 بكسل. تُقص على شكل بطاقة حقيبة. تظهر بحجم ٣٨×٢٤ بكسل.",
-      bars: [
-        ["خصم ١٥٪ على طقم الحقائب الثلاث", "15% off the three-piece set", "image", "", IMG.thumb, "right"],
-        ["ضمان ٥ سنوات على العجلات والهيكل", "5-year warranty on wheels and shell", "icon", "sicon-shield-check", "", "still"],
-        ["توصيل مجاني قبل موعد سفرك", "Free delivery before your trip", "icon", "sicon-shipping-fast", "", "right"],
-      ],
-      brand: ["رحلة", "Rihla"], mark: ["حقائب سفر تحمل أكثر", "luggage that carries more"],
-      links: [[["المقصورة", "Cabin"], "#cabin"], [["الأحجام", "Sizes"], "#sizes"], [["التجهيز", "Packing"], "#packer"], [["المزايا", "Features"], "#features"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط رقّاص للعناوين وبيروتي للنص.",
-    }),
-  },
   {
     title: "واجهة بطاقة الصعود",
     icon: "sicon-image",
@@ -270,30 +253,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["ملصق الأولوية", "Priority tag"], title: ["خصم على طقم الحقائب", "Off the luggage set"], text: ["علّق الملصق واستخدم الكود عند الدفع.", "Tag it and use the code at checkout."], percent: ["١٥٪", "15%"], code: "RIHLA15", note: ["على الطقم الكامل فقط.", "On the full set only."], button: ["احجز الطقم", "Book the set"], image: IMG.set }),
   },
-  {
-    title: "فوتر الرحلة",
-    icon: "sicon-store",
-    name: "ticket-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["خصم ١٥٪ على الطقم — توصيل مجاني قبل موعد السفر", "15% off the set — free delivery before you fly"],
-      brand: ["رحلة", "Rihla"], mark: ["BOARDING · بطاقة صعود", "BOARDING PASS"],
-      about: ["متجر سعودي لحقائب السفر، نختبر كل حقيبة قبل أن تطير معك.", "A Saudi luggage store. Every case is tested before it flies with you."],
-      payBg: "#ffffff", payInk: "#1b2a4a", payAccent: "#ef6c33",
-      col1Title: ["من · FROM", "FROM"],
-      col1: [[["حقيبة المقصورة", "Cabin check"], "#cabin"], [["الأحجام", "Sizes"], "#sizes"], [["التجهيز", "Packing"], "#packer"]],
-      col2: [[["المزايا", "Features"], "#features"], [["الأسئلة", "Questions"], "#faq"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ رحلة. جميع الحقوق محفوظة.", "© 2026 Rihla. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن حقيبة", "Hello, I have a question about a case"],
-      waBg: "#2a9d8f", waInk: "#ffffff", topBg: "#ef6c33", topInk: "#ffffff",
-    }),
-  },
 ];
 
-const tail = ["travel-stats", "luggage-lines", "travel-partners", "trip-help", "ticket-offer", "ticket-footer"];
+const tail = ["travel-stats", "luggage-lines", "travel-partners", "trip-help", "ticket-offer"];
 const templates = [
-  { name: "rihla", is_default: true, primary_color: "#ef6c33", order: ["ticket-bar", "board-hero", "cabin-check", "size-lineup", "trip-packer", "shell-tests", "feature-spots", "route-reviews", "ticket-reels", "travel-faq", ...tail] },
-  { name: "haqiba", is_default: false, primary_color: "#1b2a4a", order: ["ticket-bar", "board-hero", "size-lineup", "feature-spots", "route-reviews", "ticket-reels", "travel-faq", ...tail] },
+  { name: "rihla", is_default: true, primary_color: "#ef6c33", order: ["board-hero", "cabin-check", "size-lineup", "trip-packer", "shell-tests", "feature-spots", "route-reviews", "ticket-reels", "travel-faq", ...tail] },
+  { name: "haqiba", is_default: false, primary_color: "#1b2a4a", order: ["board-hero", "size-lineup", "feature-spots", "route-reviews", "ticket-reels", "travel-faq", ...tail] },
 ];
 
 writeBundle({
